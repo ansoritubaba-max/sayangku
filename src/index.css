@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-gold: #B76E79;
+  --color-gold: #D4AF37;
+  --color-pearl: #fdfbf9;
+  --color-warm-beige: #f5ede9;
+  --color-charcoal: #222222;
+  
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    /* Diperbarui ke bg-linear-to-br sesuai standar Tailwind v4 */
+    @apply bg-linear-to-br from-pearl via-warm-beige to-[#f0e6e3] text-charcoal;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Setup Smooth Scroll (Lenis) */
+html.lenis { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
